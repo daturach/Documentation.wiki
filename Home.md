@@ -1,7 +1,7 @@
 ## Measuring gas consumption
 ### [live data](https://emoncms.org/daturach/public)
 Note: to display the pulses on the top visualization, select D (day) and zoom in until they are visible!
-Somethink like this:
+Something like this:
 
 ![gas pulses](https://github.com/daturach/ESP8266/blob/master/wemos_gaz/gaz_pulses.jpg)
 
