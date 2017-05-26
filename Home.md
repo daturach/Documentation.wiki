@@ -11,6 +11,11 @@ Something like this:
 
 [Wemos](https://github.com/daturach/ESP8266/tree/master/wemos_gaz)
 
+
+How I fixed the sensor...
+
+![sensor](https://github.com/daturach/Documentation/blob/master/sensor_fixation.jpg)
+
 ### Schematics
 
 ![Schematics](https://github.com/daturach/Arduino/blob/master/schmitt_trigger/schematics_gaz_monitoring.jpg)
