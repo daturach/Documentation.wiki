@@ -1,5 +1,5 @@
 ## Measuring gas consumption
-### [live data](https://emoncms.org/daturach/public)
+### [live data](https://emoncms.org/daturach/public) (disabled)
 Note: to display the pulses on the top visualization, select D (day) and zoom in until they are visible!
 Something like this:
 
