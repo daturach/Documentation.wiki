@@ -11,7 +11,13 @@ Sorry, it's not "digital" but should be usable. The wiring looks complex so don'
 
 ![Wiring](https://github.com/daturach/GPIB/blob/master/images/marconi2955_interface_wires.jpg) 
 
-A couple of pictures for the finished board inside its case.
+A couple of pictures of the finished board inside its case.
+
+[Components side](https://github.com/daturach/GPIB/blob/master/images/marconi2955_interface_elements.jpg)
+
+[Case](https://github.com/daturach/GPIB/blob/master/images/marconi2955_interface_box.jpg)
+
+[Connection to Marconi](https://github.com/daturach/GPIB/blob/master/images/marconi2955_interface_completed.jpg)
 
 There is an extra connector (2x10p, male) to connect a 16 channels logic analyzer. I did not use it. The interface worked right out of the box!
 
