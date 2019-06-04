@@ -88,3 +88,5 @@ You will need some items that are pretty standard:
 
 ### References:
 [GPIB stuff, excellent](http://www.hp9845.net/9845/tutorials/hpib/)
+
+[AR488, excellent](https://github.com/Twilight-Logic/AR488)
