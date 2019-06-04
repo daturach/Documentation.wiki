@@ -23,9 +23,11 @@ If your Marconi updates its screen with the above values, then you are OK to con
 To read the AF level and distorsion values:
 
 `RD6`
+
 `++read   Read AF level`
 
 `RD7`
+
 `++read   Read distorsion`
 
 
