@@ -9,12 +9,12 @@ A picture is worth a thousand words. Here is the [schematic](something here). So
 Nothing to be done. The program is the original from Marconi.
 
 ## Tests
-You need to connect your interface to a GPIB controller. I built an AR488 based on the Arduino Uno. There are instructions on internet how to make one. It's a nice tool and it works. You open a serial communication with Putty or anything similar and you type the GPIB commands your equipment understand.
+You need to connect your interface to a GPIB controller. I built an AR488 based on the Arduino Uno. There are instructions on internet how to make one. It's a nice tool and it works. You open a serial communication with Putty or anything similar and you type the GPIB commands your equipment understands.
 
-Here are a couple of examples for the 2955. First I set the address of the test equipment. In my case, I choose 2.
+Here are a couple of examples for the 2955. First I set the address of the test equipment. In my case, I choose 2. In Putty:
 
-`++ver`
-
+`++ver  This returns the Arduino sketch version
+`
 A couple of pictures for the finished board inside its case.
 
 There is an extra connector (2x10p, male) to connect a 16 channels logic analyzer. I did not use it. The interface worked right out of the box!
