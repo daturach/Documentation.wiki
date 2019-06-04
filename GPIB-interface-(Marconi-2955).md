@@ -37,7 +37,7 @@ To read the AF level and distorsion values:
 
 You have the possibility to display custom text on the screen. I played a bit for fun.
 
-`CS   Clear the screen`
+`CS   (Clear the screen)`
 
 `WR4,2,?   ?  @@@ ?     ?      @@@`
 
