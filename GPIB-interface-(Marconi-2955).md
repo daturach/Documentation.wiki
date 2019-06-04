@@ -28,11 +28,11 @@ To read the AF level and distorsion values:
 
 `RD6`
 
-`++read   Read AF level`
+`++read   (Read AF level)`
 
 `RD7`
 
-`++read   Read distorsion`
+`++read   (Read distorsion)`
 
 
 You have the possibility to display custom text on the screen. I played a bit for fun.
@@ -50,11 +50,15 @@ You have the possibility to display custom text on the screen. I played a bit fo
 `WR4,6,?   ?  @@@  @@@@  @@@@  @@@`
 
 
-`WR4,15,?   ?  @@@   @@@  ?         ?  ?
-WR4,16,?   ? ?   ? ?   ? ?         ?  ?
-WR4,17,? ? ? ?   ?  @@@  ?      @@@   ?
-WR4,18,? ? ? ?   ? ? ?   ?     ?   ?  ?
-WR4,19, @@@   @@@  ? ?    @@@@  @@@   .`
+`WR4,15,?   ?  @@@   @@@  ?         ?  ?`
+
+`WR4,16,?   ? ?   ? ?   ? ?         ?  ?`
+
+`WR4,17,? ? ? ?   ?  @@@  ?      @@@   ?`
+
+`WR4,18,? ? ? ?   ? ? ?   ?     ?   ?  ?`
+
+`WR4,19, @@@   @@@  ? ?    @@@@  @@@   .`
 
 ### Bill of material
 You will need some items that are pretty standard:
