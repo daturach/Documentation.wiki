@@ -7,7 +7,7 @@ A picture is worth a thousand words. Here is the [schematic](something here). So
 
 A couple of pictures for the finished board inside its case.
 
-There is an extra connector (2x10p, male) to connect a 16 channels logic analyzer. I did not use it. The interface worked straight out of the box!
+There is an extra connector (2x10p, male) to connect a 16 channels logic analyzer. I did not use it. The interface worked right out of the box!
 
 ### Bill of material
 You will need some items that are pretty standard:
