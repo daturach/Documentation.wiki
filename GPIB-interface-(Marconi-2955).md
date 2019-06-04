@@ -1,1 +1,2 @@
-# Introduction
+## Introduction
+I was looking for a GPIB interface for my Marconi 2955 but couldn't find any. So, I decided to build one. I first looked at different schematics and they were all using the same drivers but Marconi, at that time, implemented the MC3448 which are nearly impossible to get these days.
