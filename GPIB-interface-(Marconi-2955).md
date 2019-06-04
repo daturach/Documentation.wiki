@@ -3,7 +3,7 @@ I was looking at a GPIB interface for my Marconi 2955 but couldn't find any. So,
 The other main difference is the GPIB controller. I decided to go for the Intel 8291a. It was an easy decision because it appears I had one chip salvaged from another test equipment (not Marconi thought). 
 
 ## Hardware
-
+A picture is worth a thousand words. Here is the [schematic](something here). Sorry, it's not "digital" but should be usable. The [wiring](something here) looks complex so don't try to follow the wires :-). As Monty Don from Gardeners World would say: "this is a job for the weekend!"
 
 
 
