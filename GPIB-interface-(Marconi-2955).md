@@ -39,26 +39,7 @@ You have the possibility to display custom text on the screen. I played a bit fo
 
 `CS   (Clear the screen)`
 
-`WR4,2,?&nbsp;   ?  @@@ ?     ?      @@@`
 
-`WR4,3,?   ? ?    ?     ?     ?   ?`
-
-`WR4,4,?@@@?  @@@ ?     ?     ?   ?`
-
-`WR4,5,?   ? ?    ?     ?     ?   ?`
-
-`WR4,6,?   ?  @@@  @@@@  @@@@  @@@`
-
-
-`WR4,15,?   ?  @@@   @@@  ?         ?  ?`
-
-`WR4,16,?   ? ?   ? ?   ? ?         ?  ?`
-
-`WR4,17,? ? ? ?   ?  @@@  ?      @@@   ?`
-
-`WR4,18,? ? ? ?   ? ? ?   ?     ?   ?  ?`
-
-`WR4,19, @@@   @@@  ? ?    @@@@  @@@   .`
 
 ### Bill of material
 You will need some items that are pretty standard:
