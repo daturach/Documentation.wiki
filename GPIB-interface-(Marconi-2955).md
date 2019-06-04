@@ -40,10 +40,15 @@ You have the possibility to display custom text on the screen. I played a bit fo
 `CS   Clear the screen`
 
 `WR4,2,?   ?  @@@ ?     ?      @@@`
+
 `WR4,3,?   ? ?    ?     ?     ?   ?`
+
 `WR4,4,?@@@?  @@@ ?     ?     ?   ?`
+
 `WR4,5,?   ? ?    ?     ?     ?   ?`
+
 `WR4,6,?   ?  @@@  @@@@  @@@@  @@@`
+
 
 `WR4,15,?   ?  @@@   @@@  ?         ?  ?
 WR4,16,?   ? ?   ? ?   ? ?         ?  ?
