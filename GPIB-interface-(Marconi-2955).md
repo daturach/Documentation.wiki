@@ -21,7 +21,7 @@ Here are a couple of examples for the 2955. First I set the address of the test 
 
 `++addr 2   (This addresses the 2955)`
 
-`RX;RG;FR170.0MZ;DI100KZ;LV-30DM;SM;FR1KZ;LV3KZFM;MD1;AC;SN2    (This is the example of the Marconi manual`
+`RX;RG;FR170.0MZ;DI100KZ;LV-30DM;SM;FR1KZ;LV3KZFM;MD1;AC;SN2    (This is the example from the Marconi manual`
 
 If your Marconi updates its screen with the above values, then you are OK to continue.
 To read the AF level and distorsion values:
@@ -43,6 +43,7 @@ Here is the complete code. Was just too cumbursome to type it in this editor...
 
 ![Code](Code here)
 
+
 ### Bill of material
 You will need some items that are pretty standard:
 * 2x10p female, pitch 2.54mm. to connect to the Marconi motherboard; Part Number 09185206813 from Harting 
@@ -50,7 +51,7 @@ You will need some items that are pretty standard:
 * GPIB connector, 24 pins female, 90°; Part Number 112-024-213R001 from NorComp Inc.
 * Flat Ribbon cable
 * GPIB cable
-* Intel 8291A GPIB controller (difficult to source)
+* Intel 8291A GPIB controller (standard but difficult to source!)
 * 74LS00 QUAD 2-INPUT NAND GATE
 * SN75160b Octal General-Purpose Interface Bus Transceiver
 * SN75161b Octal General-Purpose Interface Bus Transceiver
