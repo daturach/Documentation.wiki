@@ -12,4 +12,4 @@ The other main difference is the GPIB controller. I decided to go for the Intel 
 
 
 ### References:
-[GPIB stuff](http://www.hp9845.net/9845/tutorials/hpib/)
+[GPIB stuff, excellent](http://www.hp9845.net/9845/tutorials/hpib/)
