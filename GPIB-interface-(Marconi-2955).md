@@ -39,7 +39,7 @@ You have the possibility to display custom text on the screen. I played a bit fo
 
 `CS   (Clear the screen)`
 
-`WR4,2,?   ?  @@@ ?     ?      @@@`
+`WR4,2,?&nbsp;   ?  @@@ ?     ?      @@@`
 
 `WR4,3,?   ? ?    ?     ?     ?   ?`
 
