@@ -8,7 +8,8 @@ A picture is worth a thousand words. Here is the [schematic](something here). So
 A couple of pictures for the finished board inside its case.
 
 ### Bill of material
-
+You will need some connectors that are pretty standard:
+* 2x10 pins female, pitch 2.54mm. to connect to the Marconi motherboard; Part Number 09185206813 from Harting 
 
 
 
