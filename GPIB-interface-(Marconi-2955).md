@@ -1,5 +1,5 @@
 ## Introduction
-I was looking at a GPIB interface for my Marconi 2955 but couldn't find any. So, I decided to build one. I first looked at different schematics and they were all using the same drivers but Marconi, at that time, implemented the MC3448 which is nearly impossible to get these days.
+I was looking at a GPIB interface for my Marconi 2955 but couldn't find any. So, I decided to build one. I first looked at different schematics and they were all using the same drivers but Marconi, at that time, implemented the MC3448 which is nearly impossible to get these days. These have been replaced by SN75160b and SN75161b.
 The other main difference is the GPIB controller. I decided to go for the Intel 8291a. It was an easy decision because it appears I had one chip salvaged from another test equipment (not Marconi thought). 
 
 ## Hardware
@@ -8,11 +8,20 @@ A picture is worth a thousand words. Here is the [schematic](something here). So
 A couple of pictures for the finished board inside its case.
 
 ### Bill of material
-You will need some connectors that are pretty standard:
-* 2x10 pins female, pitch 2.54mm. to connect to the Marconi motherboard; Part Number 09185206813 from Harting 
-
-
-
+You will need some items that are pretty standard:
+* 2x10p female, pitch 2.54mm. to connect to the Marconi motherboard; Part Number 09185206813 from Harting 
+* 2x10p male, 90°, pitch 2.54mm. to connect to the GPIB interface, Part Number 09185206323 from Harting
+* GPIB connector; Part Number 112-024-213R001 from NorComp Inc.
+* Flat Ribbon cable
+* GPIB cable
+* Intel 8291A GPIB controller (difficult to source)
+* 74LS00 QUAD 2-INPUT NAND GATE
+* SN75160b Octal General-Purpose Interface Bus Transceiver
+* SN75161b Octal General-Purpose Interface Bus Transceiver
+* 74LS365 Buffers & Line Drivers
+* DIP switch 6pos., Part Number 206-6 from CTS Electrocomponents
+* Resistors 47k
+* Capacitor 4.7uF polarized
 
 
 ### References:
