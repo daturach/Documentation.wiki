@@ -7,7 +7,9 @@ A picture is worth a thousand words. Here is the schematic (better quality [here
 
 ![Schematic](https://github.com/daturach/GPIB/blob/master/images/marconi2955_interface_schematics.jpg)
 
-Sorry, it's not "digital" but should be usable. The [wiring](something here) looks complex so don't try to follow the wires :-). As Monty Don from Gardeners' World would say: "this is a job for the weekend!"
+Sorry, it's not "digital" but should be usable. The wiring looks complex so don't try to follow the wires :-). As Monty Don from Gardeners' World would say: "this is a job for the weekend!"
+
+![Wiring](https://github.com/daturach/GPIB/blob/master/images/marconi2955_interface_wires.jpg) 
 
 A couple of pictures for the finished board inside its case.
 
