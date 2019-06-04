@@ -14,7 +14,18 @@ You need to connect your interface to a GPIB controller. I built an AR488 based 
 Here are a couple of examples for the 2955. First I set the address of the test equipment. In my case, I choose 2. In Putty:
 
 `++ver  (This returns the Arduino sketch version)`
+
 `++addr 2   (This addresses the 2955)`
+
+`RX;RG;FR170.0MZ;DI100KZ;LV-30DM;SM;FR1KZ;LV3KZFM;MD1;AC;SN2    (This is the example of the Marconi manual`
+
+If your Marconi updates its screen with the above values, then you are OK to continue.
+To read the AF level and distorsion values:
+`RD6`
+`++read   Read AF level`
+
+`RD7`
+`++read   Read distorsion`
 
 
 
