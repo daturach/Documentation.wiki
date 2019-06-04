@@ -13,9 +13,10 @@ You need to connect your interface to a GPIB controller. I built an AR488 based 
 
 Here are a couple of examples for the 2955. First I set the address of the test equipment. In my case, I choose 2. In Putty:
 
-`++ver  (This returns the Arduino sketch version)
-++addr 2   (This addresses the 2955)
-`
+`++ver  (This returns the Arduino sketch version)`
+`++addr 2   (This addresses the 2955)`
+
+
 A couple of pictures for the finished board inside its case.
 
 There is an extra connector (2x10p, male) to connect a 16 channels logic analyzer. I did not use it. The interface worked right out of the box!
