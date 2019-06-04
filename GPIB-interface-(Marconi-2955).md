@@ -7,11 +7,13 @@ A picture is worth a thousand words. Here is the [schematic](something here). So
 
 A couple of pictures for the finished board inside its case.
 
+There is an extra connector (2x10p, male) to connect a 16 channels logic analyzer. I did not use it. The interface worked straight out of the box!
+
 ### Bill of material
 You will need some items that are pretty standard:
 * 2x10p female, pitch 2.54mm. to connect to the Marconi motherboard; Part Number 09185206813 from Harting 
 * 2x10p male, 90°, pitch 2.54mm. to connect to the GPIB interface, Part Number 09185206323 from Harting
-* GPIB connector; Part Number 112-024-213R001 from NorComp Inc.
+* GPIB connector, 24 pins female, 90°; Part Number 112-024-213R001 from NorComp Inc.
 * Flat Ribbon cable
 * GPIB cable
 * Intel 8291A GPIB controller (difficult to source)
