@@ -5,6 +5,10 @@ The other main difference is the GPIB controller. I decided to go for the Intel 
 ## Hardware
 A picture is worth a thousand words. Here is the [schematic](something here). Sorry, it's not "digital" but should be usable. The [wiring](something here) looks complex so don't try to follow the wires :-). As Monty Don from Gardeners' World would say: "this is a job for the weekend!"
 
+A couple of pictures for the finished board inside its case.
+
+There is an extra connector (2x10p, male) to connect a 16 channels logic analyzer. I did not use it. The interface worked right out of the box!
+
 ## Software
 Nothing to be done. The program is the original from Marconi.
 
@@ -31,10 +35,21 @@ To read the AF level and distorsion values:
 `++read   Read distorsion`
 
 
+You have the possibility to display custom text on the screen. I played a bit for fun.
 
-A couple of pictures for the finished board inside its case.
+`CS   Clear the screen`
 
-There is an extra connector (2x10p, male) to connect a 16 channels logic analyzer. I did not use it. The interface worked right out of the box!
+`WR4,2,?   ?  @@@ ?     ?      @@@`
+`WR4,3,?   ? ?    ?     ?     ?   ?`
+`WR4,4,?@@@?  @@@ ?     ?     ?   ?`
+`WR4,5,?   ? ?    ?     ?     ?   ?`
+`WR4,6,?   ?  @@@  @@@@  @@@@  @@@`
+
+`WR4,15,?   ?  @@@   @@@  ?         ?  ?
+WR4,16,?   ? ?   ? ?   ? ?         ?  ?
+WR4,17,? ? ? ?   ?  @@@  ?      @@@   ?
+WR4,18,? ? ? ?   ? ? ?   ?     ?   ?  ?
+WR4,19, @@@   @@@  ? ?    @@@@  @@@   .`
 
 ### Bill of material
 You will need some items that are pretty standard:
