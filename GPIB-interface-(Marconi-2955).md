@@ -21,6 +21,7 @@ Here are a couple of examples for the 2955. First I set the address of the test 
 
 If your Marconi updates its screen with the above values, then you are OK to continue.
 To read the AF level and distorsion values:
+
 `RD6`
 `++read   Read AF level`
 
