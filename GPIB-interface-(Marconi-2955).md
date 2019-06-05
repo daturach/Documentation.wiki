@@ -58,7 +58,7 @@ You have the possibility to display custom text on the screen. I played a bit fo
 `CS   (Clear the screen)`
 
 
-Here is the complete code; was just too cumbursome to type it in this editor...
+Here is the complete code; was just too cumbersome to type it in this editor...
 
 ![Code](https://github.com/daturach/GPIB/blob/master/images/marconi_code.png)
 
