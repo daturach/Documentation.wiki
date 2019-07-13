@@ -8,8 +8,8 @@ I connected a 12 Vdc supply (current limited at 500 mA) at pin 4 and a 5 Vdc sup
 left the SYNC input floating and measured the frequency at pin 1 with my counter. GND is pin 2.
 The results didn't show anything wrong.
 
-Frequency nominal: 10MHz
-cold: drift +200Hz
+Frequency nominal: 10MHz<br></br>
+cold: drift +200Hz<br></br>
 warm (after 15 minutes): drift -500Hz
 
 I resoldered everything back and decided to power up my 2955 with some precautions:
