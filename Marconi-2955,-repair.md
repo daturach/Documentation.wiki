@@ -23,5 +23,5 @@ I ordered them and added other components just in case like D14 (5.6 V Zener), T
 
 A few days later, the items were in the mail box.
 
-I soldered just this diode, switched the external power supply on et voilà. Job done. 
+I replaced D9, switched the external power supply on et voilà. Job done. 
 CRT is back and I can proceed with my GPIB interface and some scripts...
