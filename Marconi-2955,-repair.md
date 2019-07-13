@@ -1,4 +1,4 @@
-I was playing with my new GPIB interface when I noticed magic smoke coming out from my test equipment.
+I was playing with my new [GPIB interface](https://github.com/daturach/Documentation/wiki/GPIB-interface-(Marconi-2955)) when I noticed magic smoke coming out from my test equipment.
 I switched it off and took it apart. I was unable to locate where the problem was.
 After reading a few comments in different forums, I decided to first look at the 10MHz oscillator (OCXO). 
 I removed screws holding the HV board, then I removed the grey plastic case covering the oscillator, 
