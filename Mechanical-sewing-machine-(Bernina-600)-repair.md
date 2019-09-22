@@ -34,7 +34,6 @@ The other side...
 ![Filter](https://github.com/daturach/Bernina600/blob/master/bernina_600_filter2.jpg)
 
 
-
 As I said before, it will be difficult to find such a module. The manufacturer is "Leclanché". That company is still
 in business but doesn't produce this can anymore. So, I decided to make one.
 
@@ -45,13 +44,16 @@ Then, I replicated the same schematics seen on the can. I used 2x 68nF and 2x 2.
 Before removing the can, make sure you write down where the wires go. You don't want to do more damage to your old
 machine when you solder them back later.
 
+Add 4 wires with different colors. I took what I had. It's better if you can match the original colors.  
+
 ![New filter](https://github.com/daturach/Bernina600/blob/master/bernina_600_new_filter.jpg)
 
 
-Put some shrinking tube over the whole set of capacitors and install them back in its compartment.
+Put some shrinking tube over the whole set of capacitors. Don't cover the wires. Install the module back in its compartment.
 
 Solder the 4 wires and isolate each of them with shrinking tubes. Check carefully your connections. 
 Put everything back together and you are done!
+
 
 ![New filter in place](https://github.com/daturach/Bernina600/blob/master/bernina_600_new_filter_in_place.jpg)
 
