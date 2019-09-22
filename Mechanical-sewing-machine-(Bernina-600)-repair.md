@@ -49,7 +49,7 @@ Add 4 wires with different colors. I took what I had. It's better if you can mat
 ![New filter](https://github.com/daturach/Bernina600/blob/master/bernina_600_new_filter.jpg)
 
 
-Put some shrinking tube over the whole set of capacitors. Don't cover the wires. Install the module back in its compartment.
+Put some shrinking tube over the whole set of capacitors. Don't completely cover the wires. Install the module back in its compartment.
 
 Solder the 4 wires and isolate each of them with shrinking tubes. Check carefully your connections. 
 Put everything back together and you are done!
