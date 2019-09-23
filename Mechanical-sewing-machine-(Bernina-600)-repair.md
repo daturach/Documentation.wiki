@@ -39,7 +39,7 @@ in business but doesn't produce this can anymore. So, I decided to make one.
 
 You need 4 capacitors. I found them in my spare box. The values don't need to be exactly the ones written on the can BUT you must make sure they are rated for at least 250VAC. I live in a 230 VAC country!
 
-Then, I replicated the same schematics seen on the can. I used 2x 68nF and 2x 2.2nF. That's pretty closed, isn't it?
+Then, I replicated the same schematics seen on the can. I used 2x 68nF and 2x 2.2nF. That's pretty close, isn't it?
 
 Before removing the can, make sure you write down where the wires go. You don't want to do more damage to your old
 machine when you solder them back later.
