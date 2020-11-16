@@ -108,9 +108,11 @@ You run it like this:
 
 `python3 identifyme.py`
 
-It will return the name of your instrument if everything goes well...but you have to update your gpib.conf file to make it look like mine. See <path of file in github>. If you have another instrument, then you have to consult your manual.
+It will return the name of your instrument if everything goes well...but you have to update your gpib.conf file to make it look like mine. See [gpib.conf](https://github.com/daturach/GPIB).
 
-Open gpib.conf, go to the device section and edit the name of the instrument so that it matches the name in identifyme.py.
+If you have another instrument, then you need to consult your manual.
+
+Open gpib.conf, go to the device section and edit the name of the instrument so that it matches the name in [identifyme.py](https://github.com/daturach/GPIB).
 Then check the address of your instrument. I have set it to 6 (pad = 6).
 Check the identification command to query your device. I set it to "ID?". Then run:
 
@@ -118,5 +120,6 @@ Check the identification command to query your device. I set it to "ID?". Then r
 
 And try your python script again. You may have to tweak the other parameters too (eos, set-reos, set-bin, set-xeos, set-eot)
 
-Try the script getmyid.py. It's similar to identifyme.py. It should return the name of your device.
+Try the script [getmyid.py](https://github.com/daturach/GPIB). It's similar to identifyme.py. It should return the name of your device.
 
+To test your Visa installation, download and run [visa_test.py](https://github.com/daturach/GPIB).
