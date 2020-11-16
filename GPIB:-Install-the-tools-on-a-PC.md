@@ -1,4 +1,4 @@
-# Installing linux-gpib and pyvisa/pyvisa-py on a Pentium 4 running a Debian distribution
+## Installing linux-gpib and pyvisa/pyvisa-py on a Pentium 4 running a Debian distribution
 
 First thing first: you need a PCI-GPIB board or something similar and a GPIB cable to talk to your instrument.
 
