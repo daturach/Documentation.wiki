@@ -1,13 +1,13 @@
-## Installing linux-gpib and pyvisa/pyvisa-py on a Pentium 4 running a Debian distribution
+## Installing linux-gpib and pyvisa/pyvisa-py on a PC running a Debian distribution
 
-First thing first: you need a PCI-GPIB board or something similar and a GPIB cable to talk to your instrument.
+First things first: you need a PCI-GPIB board or something similar and GPIB cable(s) to talk to your instrument(s).
 
 We install the GPIB support, the visa files and then we test.
 We need a few tools to start this installation. Run this command in a terminal:
 
 `sudo apt install build-essential dkms linux-headers-$(uname -r)`
 
-The above command download the linux header files. You need them to build linux-gpib from the sources.
+The above command downloads the linux header files. You need them to build linux-gpib from the sources.
 
 Download the linux-GPIB support files ([kernel and user](https://sourceforge.net/projects/linux-gpib/files/)). 
 Create 2 folders, unzip and copy the **linux-gpib-kernel** files in one folder and the **linux-gpib-user** files in the second one.
@@ -19,13 +19,13 @@ cd to your **kernel** folder and type:
 
 `sudo make install`
 
-That will build and install the drivers in /usr/lib/modules/4.19.0-11-686-pae/gpib. Of course, that depends on your distribution. Check it. You should see a list of drivers for different types of boards.
+That will build and install the drivers in /usr/lib/modules/4.19.0-11-686-pae/gpib. Of course, the location depends on your distribution. Check it. You should see a list of drivers for different types of boards.
 
 Load your driver. Mine is for a PCI-GPIB board, so I have to load tnt4882.ko. Check the doc to find out what you need!
 
 `sudo modprobe tnt4882`
 
-Check if your driver is loaded:
+Check if your driver has loaded:
 
 `lsmod | grep tnt4882`
 
@@ -42,7 +42,7 @@ Then type:
 
 `sudo make install`
 
-## Visa installation
+## Installing Visa
 
 First install pip for python3 and check the installation:
 
@@ -69,6 +69,7 @@ Grab a coffee or whatever you like, we will test and connect to an instrument.
 
 On my pc, the gpib configuration file **gpib.conf** is located in /etc and udev rules files are in /etc/udev/rules.d
 
+You need to know where your files are located.
 This is pretty important to know where these files are. I spent some time dealing with this because I had another configuration
 file in another folder that was left from a previous install.
 You can check if you are using the right file. Just rename gpib.conf, and run the gpib_config utility. If that utility doesn't complain about a missing file, then you are probably editing the wrong file. Run:
@@ -99,7 +100,15 @@ You should get something showing gpib as the group with root permissions.
 
 `crw-rw---- 1 root gpib 160, 0 Nov 15 15:11 /dev/gpib0`
 
-If not, then your rules have not been applied at boot time.
+If not, then your rules have not been applied at boot time. Identify where these files are and copy them to /etc/udev/rules.d
+
+This command should help you to find their location:
+
+`sudo find / -name "*gpib-generic.rules" -type f`
+
+Reboot.
+
+## Testing the whole installation
 
 It's now time to run a small script that will identify your instrument. It is called identifyme.py
 You run it like this:
