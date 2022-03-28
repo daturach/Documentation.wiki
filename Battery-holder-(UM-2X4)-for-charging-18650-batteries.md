@@ -4,3 +4,5 @@ You print 2x2 rings, first ring with Dext=26mm., Dint=19mm., L=30mm. and second 
 When connecting the cells to your charger, make sure not to short them!
 
 Note: you do that project at your own risks!
+
+![Battery holder as described above](https://github.com/daturach/divers/blob/main/battery_holder.jpg)
