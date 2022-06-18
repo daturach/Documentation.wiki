@@ -48,6 +48,104 @@ CRC: the rest!
 | ------------- | ------------- |
 |000A8A0000020A|0186CA 0000 003B 0008 0000 4A52 048B 0001 0003 0001 0037 5453 0000 000F 0000 0000 0000 0000 0DDC 0E33 0E1D 0E13 0DFB 0E12 0000 0000 0000 0000 0000 0000 0000 0000 005F 0044 004C 0054 005E 0050 0000 0000 0000 0000 0000 0000 0000 0000 0009 0031 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 4BA1|
 
+7h4: ????
+
+11h4: ????
+
+15h4: ????
+
+19h4: ????
+
+23h4: Input voltage in mV.
+
+27h4: Output current in mA.
+
+31h4: Cycle number ????
+
+35h4: Battery type ????
+
+39h4: ????
+
+43h4: Charge time in seconds
+
+47h4: Output voltage in mV.
+
+51h4: Output current in mA. ????
+
+55h4: Output capacity in mAh ????
+
+59h4: ????
+
+63h4: ????
+
+67h4: ????
+
+71h4: ????
+
+75h4: Cell voltage 01 in mV.
+
+79h4: Cell voltage 02 in mV.
+
+83h4: Cell voltage 03 in mV.
+
+87h4: Cell voltage 04 in mV.
+
+91h4: Cell voltage 05 in mV.
+
+95h4: Cell voltage 06 in mV.
+
+95h4: Cell voltage 07 in mV.
+
+99h4: Cell voltage 08 in mV.
+
+103h4: Cell voltage 09 in mV.
+
+107h4: Cell voltage 10 in mV.
+
+111h4: Cell voltage 11 in mV.
+
+115h4: Cell voltage 12 in mV.
+
+119h4: Cell voltage 13 in mV.
+
+123h4: Cell voltage 14 in mV.
+
+127h4: Cell gap #1:  HEX:005F  DEC:95
+
+131h4: Cell gap #2:  HEX:0044  DEC:68
+
+135h4: Cell gap #3:  HEX:004C  DEC:76
+
+139h4: Cell gap #4:  HEX:0054  DEC:84
+
+143h4: Cell gap #5:  HEX:005E  DEC:94
+
+147h4: Cell gap #6:  HEX:0050  DEC:80
+
+151h4: Cell gap #7:
+
+155h4: Cell gap #8:
+
+159h4: Cell gap #9:
+
+163h4: Cell gap #10:
+
+167h4: Cell gap #11:
+
+171h4: Cell gap #12:
+
+175h4: Cell gap #13:
+
+179h4: Cell gap #14:
+
+183h4: Charge Level % ????
+
+187h4: Pack Ri ????
+
+The rest is unknown !!
+
+CRC: last 4 bytes (4BA1)
+
 | Command  | Description |
 | ------------- | ------------- |
 |000A81000201FC| Read MEM 02 |
