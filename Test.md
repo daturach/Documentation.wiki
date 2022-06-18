@@ -2,9 +2,9 @@ Bla bla here
 
 | Command  | Description |Returned value|
 | ------------- | ------------- | ------------- |
-|000A81000101FB| Read MEM 01 |004EC1000100000008005007D005DC02BC001200330062012C001400FA000000000000000000000F9C|
+|000A81000101FB| Read MEM 01 |004EC1 0001 0000 0008 0050 07D0 05DC 02BC 0012 0033 0062 012C 0014 00FA 0000 0000 0000 0000 0000 0F9C|
 
-Example: 7h4 means position 7, 4 bytes, meaning 0001 in the above value. Note that there is one control char at the start of the sequence.
+Example: 7h4 means position 7, 4 bytes, meaning 0001 in the above value. Note that there is one control char at the start and at the end of the sequence. Space are added for clarity's sake.
 
 7h4: Memory number: from  0001 to 0014
 
