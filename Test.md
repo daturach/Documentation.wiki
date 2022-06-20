@@ -1,4 +1,4 @@
-This is some info about the definition file ([hyperion.txt](https://github.com/daturach/divers)) I made for the Hyperion EOS1420inet3 charger device,
+This is some info about the definition file ([Hyperion.txt](https://github.com/daturach/divers)) I made for the Hyperion EOS1420inet3 charger device,
 tested with the Test Controller (TC) (https://lygte-info.dk/project/TestControllerIntro%20UK.html).
 The main work that remains is to decipher the CRC/Checksum algorithm. That will allow sending any commands
 to the device. See [here](https://www.eevblog.com/forum/testgear/program-that-can-log-from-many-multimeters/2625/) for a discussion about this topic.
