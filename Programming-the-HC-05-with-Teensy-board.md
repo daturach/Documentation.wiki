@@ -18,3 +18,14 @@ Open the Arduino serial monitor interface and start entering your commands. AT c
 |AT+PSWD?|+PSWD:1234 OK| |
 |AT+UART?|+UART=9600,0,0 OK| |
 |AT+ORGL|| Restore the default values |
+
+
+To change values:
+
+| AT Command  | BT Response |Comments|
+| ------------- | ------------- | ------------- |
+|AT+NAME=mygps| OK |Change BT name seen by your applications |
+|AT+UART=4800,0,0| OK |Change speed, Stop bit(1) and Parity bit(none) |
+
+
+**Note**: 
