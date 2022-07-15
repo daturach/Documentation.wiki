@@ -1,4 +1,4 @@
-I had a need to connect my GPS to my PC or any other devices that support Bluetooth and especially the HC-05 module.
+I had a need to connect my GPS to a Bluetooth module. I used the HC-05 module for this purpose.
 
 Here is a pretty simple way to do it. You need:
 
@@ -7,6 +7,8 @@ Here is a pretty simple way to do it. You need:
 - a Bluetooth dongle if connecting to your PC
 - a way to program the HC-05 (see [here](https://github.com/daturach/Documentation/wiki/Programming-the-HC-05-with-Teensy-board) for an example)
 - a power supply (battery, etc.) that can deliver 3.3 VDC
+
+You may need a cable that invert (cross) RX and TX between your GPS and the 9 pins connector. 
 
 
 Schematic:
