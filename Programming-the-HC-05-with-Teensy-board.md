@@ -28,4 +28,11 @@ To change values:
 |AT+UART=4800,0,0| OK |Change speed, Stop bit(1) and Parity bit(none) |
 
 
-**Note**: 
+**Note**: Serial monitor interface and its settings:
+
+![Serial Monitor Interface](https://github.com/daturach/Teensy/blob/main/serial_monitor_settings.png)
+
+
+Schematic:
+
+![Schematic](https://github.com/daturach/Teensy/blob/main/schematic_hc_05_teensy.png)
