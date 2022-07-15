@@ -1,0 +1,20 @@
+Do you remember the AT commands used in your old modems in the eighties?
+Well, then stay tuned...
+
+First, the bluetooth module has to be switched to **AT commands mode**.
+To do so, switch OFF your Teensy and BT module.
+
+**Press and hold** the push button and switch both devices ON. You will see the BT led blinking slowly; every 2 secs or so.
+You are now in AT commands mode. And the fun can start.
+
+Then, load the [sketch](https://github.com/daturach/Teensy/blob/main/prog_hc_05.ino).
+
+Open the Arduino serial monitor interface and start entering your commands. AT commands are capitalized.
+
+| AT Command  | BT Response |Comments|
+| ------------- | ------------- | ------------- |
+|AT| OK | |
+|AT+NAME?|+NAME:HC-05 OK| |
+|AT+PSWD?|+PSWD:1234 OK| |
+|AT+UART?|+UART=9600,0,0 OK| |
+|AT+ORGL|| Restore the default values |
