@@ -1,0 +1,53 @@
+The goal is to add a bluetooth module to an Hyperion charger. This is not new and you can find such a project [here](https://www.wheelchairdriver.com/hyperion-1420-bluetooth-conversion.htm).
+
+
+It is very well documented. I did follow these instructions and managed to complete it in a couple of hours.
+
+There are a few things I have done differently and there are described here.
+I provide as well some more info and a schematic of the connections with the current BT module
+I bought a few weeks ago.
+
+First, you should read the instructions provided in the link above. I am here concerned about 
+the EOS1420i model. I know nothing about the other models.
+
+**Note**: It's not necessary to disconnect the internal cables. You can solder the wires from the side of the charger.
+
+Material needed:
+* BT module type HC-05
+* Hyperion EOS1420inet3 with firmware 5.96 (may work with other versions) and PC application Hyperion EOS Control & Data Suite (dated 2013-08-21)
+
+### Schematics
+
+![Schematics](https://github.com/daturach/divers/blob/main/hyperion_BT_schematic.png)
+
+
+Then, it's time to pair your BT device with your PC. I have a Toshiba dongle. Your model is probably different but the end result should be the same!
+
+Switch on your charger. The HC-05 should start blinking (fast). 
+Then, add a new connection and follow the instructions on the screen. If everything went well,
+you will see a new icon named HC-05. This name depends on your BT board and you can change it but this requires
+more work and it's not necessary for this project. (see [here](https://github.com/daturach/Documentation/wiki/Programming-the-HC-05-with-Teensy-board))
+
+Then, right click on this new icon and connect. Your HC-05 will start blinking fast once every 2 secs
+when the connection is established.
+
+![Connection](https://github.com/daturach/divers/blob/main/bt_connection.jpg)
+
+It's now time to connect your app to your charger.
+
+The first thing is to identify the port used by the dongle. On mine, I just have to click on "Détails..." and identify the port (COM43 in this case).
+
+![Port](https://github.com/daturach/divers/blob/main/bt_connection_detail.jpg)
+
+Create a Desktop shortcut by adding a new icon for your app. (see [here again](https://www.wheelchairdriver.com/hyperion-1420-bluetooth-conversion.htm))
+
+
+Once done, start your app. and go to File --> Manual COM Port selection
+
+In the "Select COM Ports" dialog Box, select COM43 and click "OK".
+
+![COM port selection](https://github.com/daturach/divers/blob/main/bt_connection_port_selection.jpg)
+
+Then go to File --> Re-Initialize chargers
+
+You should be ready to use your charger.
