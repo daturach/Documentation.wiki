@@ -51,3 +51,7 @@ In the "Select COM Ports" dialog Box, select COM43 and click "OK".
 Then go to File --> Re-Initialize chargers
 
 You should be ready to use your charger.
+
+Hyperion with Bluetooth module installed outside of the case:
+
+![Hyperion with BT module](https://github.com/daturach/divers/blob/main/hyperion_bt_module.jpg)
