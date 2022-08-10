@@ -55,3 +55,8 @@ You should be ready to use your charger.
 Hyperion with Bluetooth module installed outside of the case:
 
 ![Hyperion with BT module](https://github.com/daturach/divers/blob/main/hyperion_bt_module.jpg)
+
+### Important note:
+
+### With my current setup, I can read data from the Hyperion without issues. However, I cannot save data back to the hyperion. 
+### More info later when available.
