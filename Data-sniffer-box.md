@@ -14,7 +14,7 @@ to have a PC with 2 serial ports.
 To sniff the data, you can use PuTTY, Termite. You have quite a few options.
 
 There is a possibility to connect a bluetooth module (BT) and replace one physical COM port. More about this option
-in another discussion.
+in [another discussion](https://github.com/daturach/Documentation/wiki/Data-sniffer-with-Bluetooth-module).
 Obviously, your PC would need a BT module attached to a USB port.
 
 Schematics:
