@@ -51,67 +51,67 @@ CRC: the rest!
 | ------------- | ------------- |
 |000A8A0000020A|0186CA 0000 003B 0008 0000 4A52 048B 0001 0003 0001 0037 5453 0000 000F 0000 0000 0000 0000 0DDC 0E33 0E1D 0E13 0DFB 0E12 0000 0000 0000 0000 0000 0000 0000 0000 005F 0044 004C 0054 005E 0050 0000 0000 0000 0000 0000 0000 0000 0000 0009 0031 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 4BA1|
 
-7h4: ????
+7h4: ???? (0000)
 
-11h4: ????
+11h4: ???? (003B)
 
-15h4: ????
+15h4: ???? (0008)
 
-19h4: ????
+19h4: ???? (0000)
 
-23h4: Input voltage in mV.
+23h4: Input voltage in mV. (4A52)
 
-27h4: Output current in mA.
+27h4: Output current in mA. (048B)
 
-31h4: Cycle number ????
+31h4: Cycle number ???? (0001)
 
-35h4: Battery type ????
+35h4: Battery type ???? (0003)
 
-39h4: ????
+39h4: ???? (0001)
 
-43h4: Charge time in seconds
+43h4: Charge time in seconds (0037)
 
-47h4: Output voltage in mV.
+47h4: Output voltage in mV. (5453)
 
-51h4: Output current in mA. ????
+51h4: Output current in mA. ???? (0000)
 
-55h4: Output capacity in mAh ????
+55h4: Output capacity in mAh ???? (000F)
 
-59h4: ????
+59h4: ???? (0000)
 
-63h4: ????
+63h4: ???? (0000)
 
-67h4: ????
+67h4: ???? (0000)
 
-71h4: ????
+71h4: ???? (0000)
 
-75h4: Cell voltage 01 in mV.
+75h4: Cell voltage 01 in mV. (0DDC)
 
-79h4: Cell voltage 02 in mV.
+79h4: Cell voltage 02 in mV. (0E33)
 
-83h4: Cell voltage 03 in mV.
+83h4: Cell voltage 03 in mV. (0E1D)
 
-87h4: Cell voltage 04 in mV.
+87h4: Cell voltage 04 in mV. (0E13)
 
-91h4: Cell voltage 05 in mV.
+91h4: Cell voltage 05 in mV. (0DFB)
 
-95h4: Cell voltage 06 in mV.
+95h4: Cell voltage 06 in mV. (0E12)
 
-95h4: Cell voltage 07 in mV.
+95h4: Cell voltage 07 in mV. (0000)
 
-99h4: Cell voltage 08 in mV.
+99h4: Cell voltage 08 in mV. (0000)
 
-103h4: Cell voltage 09 in mV.
+103h4: Cell voltage 09 in mV. (0000)
 
-107h4: Cell voltage 10 in mV.
+107h4: Cell voltage 10 in mV. (0000)
 
-111h4: Cell voltage 11 in mV.
+111h4: Cell voltage 11 in mV. (0000)
 
-115h4: Cell voltage 12 in mV.
+115h4: Cell voltage 12 in mV. (0000)
 
-119h4: Cell voltage 13 in mV.
+119h4: Cell voltage 13 in mV. (0000)
 
-123h4: Cell voltage 14 in mV.
+123h4: Cell voltage 14 in mV. (0000)
 
 127h4: Cell gap #1:  HEX:005F  DEC:95
 
