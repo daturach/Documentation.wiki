@@ -15,7 +15,7 @@ Example: 7h4 means position 7, 4 bytes, meaning 0001 in the above value. Note th
 
 15h4: Number of cells: 0001:1s, 0002:2s, 0003:3s .... 0008:8s
 
-19h4: Capacity in mAh (0050)
+19h4: Battery capacity in mAh (0050)
 
 23h4: Charge current in mA (07D0)
 
@@ -27,7 +27,7 @@ Example: 7h4 means position 7, 4 bytes, meaning 0001 in the above value. Note th
 
 39h4: Cutoff Temp in °C (0033)
 
-43h4: Charge capacity Limit in % (0062)
+43h4: Charge capacity Limit (TCS Capacity) in % (0062)
 
 47h4: Safety timer in min. (012C)
 
@@ -35,15 +35,15 @@ Example: 7h4 means position 7, 4 bytes, meaning 0001 in the above value. Note th
 
 55h4: Trickle current in mA. (00FA)
 
-59h4: Don't know!! (0000)
+59h4: TCS End action (0000)
 
-63h4: Don't know!! (0000)
+63h4: TVC adjust voltage in mV (0000)
 
-67h4: Don't know!! (0000)
+67h4: Pb Bat floating voltage in V (0000)
 
-71h4: Pb Bat Charger Voltage in V. (0000)
+71h4: Pb Bat charger voltage in V (0000)
 
-75h4: Set store in % (0000)
+75h4: TCS Set store in % (0000)
 
 CRC: the rest!
 
