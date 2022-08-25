@@ -1,6 +1,6 @@
 This is some info about the definition file ([Hyperion.txt](https://github.com/daturach/divers/blob/main/Hyperion.txt)) I made for the Hyperion EOS1420inet3 charger device,
 tested with the Test Controller (TC) (https://lygte-info.dk/project/TestControllerIntro%20UK.html).
-The main work that remains is to decipher the CRC/Checksum algorithm. 
+The main work that remains is to decipher the CRC/Checksum algorithm. A few weeks later...
 
 Deciphering this checksum is a big word. It's more like when do you start looking at this problem? :-)
 Well, now it's done and looks quite easy. As an example, let's take the below returned value without the spaces and without the checksum value (0F9C):
