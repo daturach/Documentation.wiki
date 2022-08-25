@@ -1,6 +1,15 @@
 This is some info about the definition file ([Hyperion.txt](https://github.com/daturach/divers/blob/main/Hyperion.txt)) I made for the Hyperion EOS1420inet3 charger device,
 tested with the Test Controller (TC) (https://lygte-info.dk/project/TestControllerIntro%20UK.html).
-The main work that remains is to decipher the CRC/Checksum algorithm. That will allow sending any commands
+The main work that remains is to decipher the CRC/Checksum algorithm. 
+
+Deciphering this checksum is a big word. It's more like when do you start looking at this problem? :-)
+Well, now it's done and looks quite easy. As an example, let's take the below returned value without the spaces and without the checksum value (0F9C):
+* First, convert this value to ASCII. **Result**: 48,48,52,69,67,49,48,48,48,49,48,48,48,48,48,48,48,56,48,48,53,48,48,55,68,48,48,53,68,67,48,50,66,67,48,48,49,50,48,48,51,51,48,48,54,50,48,49,50,67,48,48,49,52,48,48,70,65,48,48,48,48,48,48,48,48,48,48,48,48,48,48,48,48,48,48,48,48
+* Calculate the SUM: **Result**: 3996
+* Convert the result to HEX: **Result**: F9C
+* Add a zero in front and you are done! Niiiice
+
+That will allow sending any commands
 to the device. See [here](https://www.eevblog.com/forum/testgear/program-that-can-log-from-many-multimeters/2625/) for a discussion about this topic.
 
 | Command  | Description |Returned value|
@@ -216,3 +225,64 @@ CRC: last 4 bytes (4BA1)
 |004E01000100000008005007D005DC02BC001200330064012C00140000000003E80000000000000F84| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, Discharge current:1.5A, Discharge volts:0.7 volt/cell, Peak sens:18 mV/C, Cutoff Temp:50 °C, Safety Timer enable:400 min, Pre peak delay:20 min., HEX:0014, DEC:20|
 |004E01000100000008005007D005DC02BC001200330064012C001400FA000003E80000000000000FAB| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, Discharge current:1.5A, Discharge volts:0.7 volt/cell, Peak sens:18 mV/C, Cutoff Temp:50 °C, Safety Timer enable:400 min, Pre peak delay:20 min., Trickle Current:250 mA, HEX:00FA, DEC:250|
 |004E01000100000008005007D005DC02BC001200330062012C001400FA000003E80000000000000FA9| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, Discharge current:1.5A, Discharge volts:0.7 volt/cell, Peak sens:18 mV/C, Cutoff Temp:50 °C, Safety Timer enable:400 min, Pre peak delay:20 min., Trickle Current:250 mA, Charge Capacity Limit:98 %, HEX:0062, DEC:98|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
