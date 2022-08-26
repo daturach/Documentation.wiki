@@ -164,6 +164,29 @@ The rest is unknown !!
 
 CRC: last 4 bytes (4BA1)
 
+| Command (data viewer)  | Returned value|
+| ------------- | ------------- |
+|000A82000001FB|00EAC2 0000 4C1D 1EF5 0013 0000 0000 0000 0000 0000 0000 0000 0079 0036 03C1 0000 1F73 0000 0000 0000 03C1 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 2CE4|
+
+11h4: Input voltage (4C1D)
+
+15h4: Output voltage (1EF5)
+
+19h4: Battery resistance (0013)
+
+51h4: Discharge time in minutes (0079)
+
+55h4: Discharge time in seconds (0036)
+
+59h4: Cycle #1, Discharge: output capacity (03C1)
+
+63h4: ???? (0000)
+
+67h4: Charge avg voltage (1F73)
+
+83h4: Output capacity ?? (03C1)
+
+
 | Command  | Description |
 | ------------- | ------------- |
 |000A81000201FC| Read MEM 02 |
