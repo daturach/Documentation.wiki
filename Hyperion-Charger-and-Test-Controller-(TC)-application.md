@@ -76,15 +76,15 @@ CRC: the rest!
 
 35h4: Battery type ???? (0003)
 
-39h4: ???? (0001)
+39h4: Channel 1 Discharge ???? (0001)
 
 43h4: Charge time in seconds (0037)
 
 47h4: Output voltage in mV. (5453)
 
-51h4: Output current in mA. ???? (0000)
+51h4: Output current in mA. Discharge (0000)
 
-55h4: Output capacity in mAh ???? (000F)
+55h4: Output capacity in mAh Discharge (000F)
 
 59h4: ???? (0000)
 
@@ -152,7 +152,13 @@ CRC: the rest!
 
 183h4: Charge Level % ????
 
-187h4: Pack Ri ????
+187h4: Charge Level %
+
+191h4: Pack Ri mOhm
+
+....
+
+203h4: Output Voltage mV Discharge
 
 The rest is unknown !!
 
