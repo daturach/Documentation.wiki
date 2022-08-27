@@ -82,9 +82,9 @@ CRC: the rest!
 
 47h4: Output voltage in mV. (5453)
 
-51h4: Output current in mA. Discharge (0000)
+51h4: Output current in mA. Charge/Discharge (0000)
 
-55h4: Output capacity in mAh Discharge (000F)
+55h4: Output capacity in mAh Charge/Discharge (000F)
 
 59h4: ???? (0000)
 
@@ -106,61 +106,61 @@ CRC: the rest!
 
 95h4: Cell voltage 06 in mV. (0E12)
 
-95h4: Cell voltage 07 in mV. (0000)
+99h4: Cell voltage 07 in mV. (0000)
 
-99h4: Cell voltage 08 in mV. (0000)
+103h4: Cell voltage 08 in mV. (0000)
 
-103h4: Cell voltage 09 in mV. (0000)
+107h4: Cell voltage 09 in mV. (0000)
 
-107h4: Cell voltage 10 in mV. (0000)
+111h4: Cell voltage 10 in mV. (0000)
 
-111h4: Cell voltage 11 in mV. (0000)
+115h4: Cell voltage 11 in mV. (0000)
 
-115h4: Cell voltage 12 in mV. (0000)
+119h4: Cell voltage 12 in mV. (0000)
 
-119h4: Cell voltage 13 in mV. (0000)
+123h4: Cell voltage 13 in mV. (0000)
 
-123h4: Cell voltage 14 in mV. (0000)
+127h4: Cell voltage 14 in mV. (0000)
 
-127h4: Cell gap #1:  HEX:005F  DEC:95
+131h4: Internal Resistance Cell #1:  HEX:005F  DEC:95  (9.5 mOhm)
 
-131h4: Cell gap #2:  HEX:0044  DEC:68
+135h4: Internal Resistance Cell #2:  HEX:0044  DEC:68  (6.8 mOhm)
 
-135h4: Cell gap #3:  HEX:004C  DEC:76
+139h4: Internal Resistance Cell #3:  HEX:004C  DEC:76  (7.6 mOhm)
 
-139h4: Cell gap #4:  HEX:0054  DEC:84
+143h4: Internal Resistance Cell #4:  HEX:0054  DEC:84  (8.4 mOhm)
 
-143h4: Cell gap #5:  HEX:005E  DEC:94
+147h4: Internal Resistance Cell #5:  HEX:005E  DEC:94  (9.4 mOhm)
 
-147h4: Cell gap #6:  HEX:0050  DEC:80
+151h4: Internal Resistance Cell #6:  HEX:0050  DEC:80  (8.0 mOhm)
 
-151h4: Cell gap #7:
+155h4: Internal Resistance Cell #7:
 
-155h4: Cell gap #8:
+159h4: Internal Resistance Cell #8:
 
-159h4: Cell gap #9:
+163h4: Internal Resistance Cell #9:
 
-163h4: Cell gap #10:
+167h4: Internal Resistance Cell #10:
 
-167h4: Cell gap #11:
+171h4: Internal Resistance Cell #11:
 
-171h4: Cell gap #12:
+175h4: Internal Resistance Cell #12:
 
-175h4: Cell gap #13:
+179h4: Internal Resistance Cell #13:
 
-179h4: Cell gap #14:
+183h4: Internal Resistance Cell #14:
 
-183h4: Charge Level % ????
+187h4: Charge Level %
 
-187h4: Charge Level %
+191h4: Internal resistance Pack Ri mOhm  HEX:0031  DEC:49
 
-191h4: Pack Ri mOhm
+195h4: ????
 
 ....
 
-203h4: Output Voltage mV Discharge
+203h4: Output Voltage mV Discharge ????
 
-The rest is unknown !!
+207h4-391h4: Unknown !!
 
 CRC: last 4 bytes (4BA1)
 
