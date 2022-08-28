@@ -54,7 +54,11 @@ Example: 7h4 means position 7, 4 bytes, meaning 0001 in the above value. Note th
 
 75h4: TCS Set store in % (0000)
 
-CRC: the rest!
+79h4: Checksum: 0F9C
+
+| Command (with spaces for clarity) | Description|
+| ------------- | ------------- |
+| 004E01 0001 0003 0001 0014 00C8 00C8 0DAC 0000 0032 0064 012C 0000 0000 0000 03E8 0000 0000 003C 0F8D |Write parameters to MEM 01, see above for description|
 
 | Command  | Returned value|
 | ------------- | ------------- |
@@ -162,7 +166,7 @@ CRC: the rest!
 
 207h4-391h4: Unknown !!
 
-CRC: last 4 bytes (4BA1)
+Checksum: last 4 bytes (4BA1)
 
 | Command (data viewer)  | Returned value|
 | ------------- | ------------- |
@@ -173,6 +177,8 @@ CRC: last 4 bytes (4BA1)
 15h4: Output voltage (1EF5)
 
 19h4: Battery resistance (0013)
+
+...
 
 51h4: Discharge time in minutes (0079)
 
@@ -216,44 +222,34 @@ CRC: last 4 bytes (4BA1)
 |000E110007000302C1| Balance (11), Solo Mode, Param in MEM 07|
 |000E070007000302C6| Storage (07), Solo Mode, Param in MEM 07|
 |000E060007000302C5| Discharge (06), Solo Mode, Param in MEM 07|
-|0036030000000100010006000100010001000201180190000927100A60| User setup, Temperature mode: Fahrenheit|
-|0036030000000000010006000100010001000201180190000927100A5F| User setup, Temperature mode: Celsius|
-|0036030000000000010006000100010001000201180190000927100A5F| User setup, Sound enabled|
-|0036030000000000010006000000010001000201180190000927100A5E| User setup, Sound disabled|
-|0036030000000000010006000000000000000201180190000927100A5C| User setup, End sound disabled|
-|0036030000000000000006000000000000000201180190000927100A5B| User setup, End sound time: No cutoff|
-|0036030000000000010006000000000000000201180190000927100A5C| User setup, End sound time: 5 seconds|
-|0036030000000000020006000000000000000201180190000927100A5D| User setup, End sound time: 15 seconds|
-|0036030000000000030006000000000000000201180190000927100A5E| User setup, End sound time: 1 minute|
-|0036030000000000040006000000000000000201180190000927100A5F| User setup, End sound time: 5 minutes|
-|003603000000000004000A000000000000000201180190000927100A6A| User setup, End sound melody (10 different), HEX:000A, DEC:10|
-|003603000000000004000A000000000000000601180190000927100A6E| User setup, Lipo max C, HEX:0006, DEC:6|
-|003603000000000004000A000000000000000601180190000927100A6E| User setup, Power supply voltage, 28.0 Volts, HEX:0118, DEC:280|
-|003603000000000004000A000000000000000601180190000927100A6E| User setup, Power supply current, 40.0 A, HEX:0190, DEC:400|
-|003603000000000004000A000000000000000601180190000927100A6E| User setup, Input voltage low warning, 10.000 V, HEX:2710, DEC:10000|
-|004E01000100000001001400C800C80320000000320064012C00000000000003E800000000003C0F57| Memory editor, Change in memory 01, Change Battery Type (NiCd), HEX: 0000, DEC:0|
-|004E01000100010001001400C800C80320000000320064012C00000000000003E800000000003C0F58| Memory editor, Change in memory 01, Change Battery Type (NiMh), HEX:0001, DEC:1|
-|004E01000100020001001400C800C80DAC000000320064012C00000000000003E800000000003C0F8C| Memory editor, Change in memory 01, Change Battery Type (Lilo), HEX:0002, DEC:2|
-|004E01000100030001001400C800C80DAC000000320064012C00000000000003E800000000003C0F8D| Memory editor, Change in memory 01, Change Battery Type (LiPo), HEX:0003, DEC:3|
-|004E01000100040001001400C800C80AF0000000320064012C00000000000003E800000000003C0F7D| Memory editor, Change in memory 01, Change Battery Type (LiFe), HEX:0004, DEC:4|
-|004E01000100050001001400C800C80708000000320064012C00000000000003E800000000003C0F66| Memory editor, Change in memory 01, Change Battery Type (Pb), HEX:0005, DEC:5|
-|004E01000100000002001400C800C80320000000320064012C00000000000003E800000000003C0F58| Memory editor, Change only in memory 01, NiCd, 2cells, HEX:0002, DEC:2|
-|004E01000100000004001400C800C80320000000320064012C00000000000003E800000000003C0F5A| Memory editor, Change only in memory 01, NiCd, 4cells, HEX:0004, DEC:4|
-|004E01000100000008001400C800C80320000000320064012C00000000000003E800000000003C0F5E| Memory editor, Change only in memory 01, NiCd, 8cells, HEX:0008, DEC:8|
-|004E01000100000008001400C800C80320000000320064012C00000000000003E800000000003C0F5E| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:200mAh, HEX:0014, DEC:20|
-|004E01000100000008004600C800C80320000000320064012C00000000000003E800000000003C0F63| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:700mAh, HEX:0046, DEC:70|
-|004E01000100000008005003E800C80320000000320064012C00000000000003E800000000003C0F63| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:1A, HEX:03E8, DEC:1000|
-|004E01000100000008005007D000C80320000000320064012C00000000000003E800000000003C0F5E| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, HEX:07D0, DEC:2000|
-|004E01000100000008005007D003E80320000000320064012C00000000000003E800000000003C0F63| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, Discharge current:1A, HEX:03E8, DEC:1000|
-|004E01000100000008005007D005DC0320000000320064012C00000000000003E800000000003C0F6F| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, Discharge current:1.5A, HEX:05DC, DEC:1500|
-|004E01000100000008005007D005DC02BC000000320064012C00000000000003E800000000003C0F91| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, Discharge current:1.5A, Discharge volts: 0.7 volt/cell, HEX:02BC, DEC:700|
-|004E01000100000008005007D005DC02BC000A00320064012C00000000000003E800000000003C0FA2| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, Discharge current:1.5A, Discharge volts:0.7 volt/cell, Peak sens : 10 mV/C, HEX:000A, DEC:10|
-|004E01000100000008005007D005DC02BC001200320064012C00000000000003E800000000003C0F94| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, Discharge current:1.5A, Discharge volts:0.7 volt/cell, Peak sens:18 mV/C, HEX:0012, DEC:18|
-|004E01000100000008005007D005DC02BC001200320064012C00000000000003E800000000003C0F94| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, Discharge current:1.5A, Discharge volts:0.7 volt/cell, Peak sens:18 mV/C, Cutoff Temp:50 °C, HEX:0032, DEC:50|
-|004E01000100000008005007D005DC02BC001200330064019000000000000003E800000000003C0F89| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, Discharge current:1.5A, Discharge volts:0.7 volt/cell, Peak sens:18 mV/C, Cutoff Temp:50 °C, Safety Timer enable:400 min, HEX:0190, DEC:400|
-|004E01000100000008005007D005DC02BC001200330064012C00140000000003E80000000000000F84| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, Discharge current:1.5A, Discharge volts:0.7 volt/cell, Peak sens:18 mV/C, Cutoff Temp:50 °C, Safety Timer enable:400 min, Pre peak delay:20 min., HEX:0014, DEC:20|
-|004E01000100000008005007D005DC02BC001200330064012C001400FA000003E80000000000000FAB| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, Discharge current:1.5A, Discharge volts:0.7 volt/cell, Peak sens:18 mV/C, Cutoff Temp:50 °C, Safety Timer enable:400 min, Pre peak delay:20 min., Trickle Current:250 mA, HEX:00FA, DEC:250|
-|004E01000100000008005007D005DC02BC001200330062012C001400FA000003E80000000000000FA9| Memory editor, Change only in memory 01, NiCd, 8cells, Battery capacity:800mAh, Charge current:2A, Discharge current:1.5A, Discharge volts:0.7 volt/cell, Peak sens:18 mV/C, Cutoff Temp:50 °C, Safety Timer enable:400 min, Pre peak delay:20 min., Trickle Current:250 mA, Charge Capacity Limit:98 %, HEX:0062, DEC:98|
+|003603 0000 0001 0001 0006 0001 0001 0001 0002 0118 0190 0009 2710 0A60| User setup tab|
+
+7h4: ????
+
+11h4: Temperature; Celcius: 0000, Fahrenheit: 0001
+
+15h4: End sound time; No cutoff: 0001, 5 seconds: 0001, 15 seconds: 0002, 1 minute: 0003, 5 minutes: 0004
+
+19h4: End sound melody: 10 different
+
+23h4: Sound enable: 0001, disabled: 0000
+
+27h4: End sound enable: 0001, disabled: 0000
+
+31h4: ????
+
+35h4: Lipo max C
+
+39h4: Power supply voltage, HEX: 0118, DEC:280 (20.0 Volts)
+
+43h4: Power supply current, HEX: 0190, DEC: 400 (40.0 A)
+
+47h4: ????
+
+51h4: Input voltage low warning, HEX: 2710, DEC: 10000 (10.000 V)
+
+55h4: Checksum: 0A60
+
 
 
 
