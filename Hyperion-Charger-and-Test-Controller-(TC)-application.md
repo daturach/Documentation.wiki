@@ -172,13 +172,27 @@ Checksum: last 4 bytes (4BA1)
 | ------------- | ------------- |
 |000A82000001FB|00EAC2 0000 4C1D 1EF5 0013 0000 0000 0000 0000 0000 0000 0000 0079 0036 03C1 0000 1F73 0000 0000 0000 03C1 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 2CE4|
 
+7h4: 0000 ????
+
 11h4: Input voltage (4C1D)
 
 15h4: Output voltage (1EF5)
 
 19h4: Battery resistance (0013)
 
-...
+23h4: Current temperature (0000)
+
+27h4: Peak  temperature (0000)
+
+31h4: Charge time in minute
+
+35h4: Charge time in seconds
+
+39h4: Cycle #1 Charge output capacity
+
+43h4: ????
+
+47h4: Charge peak voltage
 
 51h4: Discharge time in minutes (0079)
 
@@ -186,11 +200,21 @@ Checksum: last 4 bytes (4BA1)
 
 59h4: Cycle #1, Discharge: output capacity (03C1)
 
-63h4: ???? (0000)
+63h4: ????
 
 67h4: Charge avg voltage (1F73)
 
-83h4: Output capacity ?? (03C1)
+71h4: ????
+
+75h4: Cycle #1, Charge output capacity
+
+79h4: ????
+
+83h4: Cycle #1: Discharge output capacity (03C1)
+
+87h4 - 231h4 ???? (probably the 10 possible cycles!)
+
+235h4: Checksum
 
 
 | Command  | Description |
