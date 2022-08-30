@@ -60,7 +60,7 @@ Example: 7h4 means position 7, 4 bytes, meaning 0001 in the above value. Note th
 | ------------- | ------------- |
 | 004E01 0001 0003 0001 0014 00C8 00C8 0DAC 0000 0032 0064 012C 0000 0000 0000 03E8 0000 0000 003C 0F8D |Write parameters to MEM 01, see above for description|
 
-| Command  | Returned value|
+| Command (Log viewer)  | Returned value|
 | ------------- | ------------- |
 |000A8A0000020A|0186CA 0000 003B 0008 0000 4A52 048B 0001 0003 0001 0037 5453 0000 000F 0000 0000 0000 0000 0DDC 0E33 0E1D 0E13 0DFB 0E12 0000 0000 0000 0000 0000 0000 0000 0000 005F 0044 004C 0054 005E 0050 0000 0000 0000 0000 0000 0000 0000 0000 0009 0031 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 4BA1|
 
@@ -226,7 +226,7 @@ Checksum: last 4 bytes (4BA1)
 
 7h4: ????
 
-11h4: Temperature; Celcius: 0000, Fahrenheit: 0001
+11h4: Temperature; Celsius: 0000, Fahrenheit: 0001
 
 15h4: End sound time; No cutoff: 0001, 5 seconds: 0001, 15 seconds: 0002, 1 minute: 0003, 5 minutes: 0004
 
