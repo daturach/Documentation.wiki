@@ -246,29 +246,30 @@ Checksum: last 4 bytes (4BA1)
 |000E11 0007 0003 02C1| Balance (11), Solo Mode, Param in MEM 07|
 |000E07 0007 0003 02C6| Storage (07), Solo Mode, Param in MEM 07|
 |000E06 0007 0003 02C5| Discharge (06), Solo Mode, Param in MEM 07|
-|003603 0000 0001 0001 0006 0001 0001 0001 0002 0118 0190 0009 2710 0A60| User setup tab|
+|000A83 0000 01FC| Read User setup data
+|003603 0000 0001 0001 0006 0001 0001 0001 0002 0118 0190 0009 2710 0A60| Set User setup data|
 
-7h4: ????
+7h4: 0000 not used?
 
-11h4: Temperature; Celsius: 0000, Fahrenheit: 0001
+11h4: Temperature mode; Celsius: 0000, Fahrenheit: 0001
 
-15h4: End sound time; No cutoff: 0001, 5 seconds: 0001, 15 seconds: 0002, 1 minute: 0003, 5 minutes: 0004
+15h4: End sound time; No cutoff: 0000, 5 seconds: 0001, 15 seconds: 0002, 1 minute: 0003, 5 minutes: 0004
 
-19h4: End sound melody: 10 different
+19h4: End sound melody: 10 different, 1:0001, 2:0002, ..., 9:0009, 10:000A
 
-23h4: Sound enable: 0001, disabled: 0000
+23h4: Button sound enabled: 0001, disabled: 0000
 
-27h4: End sound enable: 0001, disabled: 0000
+27h4: End sound enabled: 0001, disabled: 0000
 
-31h4: ????
+31h4: Progress sound: enabled:0001, disabled:0000
 
-35h4: Lipo max C
+35h4: Lipo max C: 1C:0001, 2C:0002, ..., 6C:0006
 
-39h4: Power supply voltage, HEX: 0118, DEC:280 (20.0 Volts)
+39h4: Power supply voltage, HEX: 0118, DEC:280 (28.0 Volts)
 
 43h4: Power supply current, HEX: 0190, DEC: 400 (40.0 A)
 
-47h4: ????
+47h4: 0009: Not used?
 
 51h4: Input voltage low warning, HEX: 2710, DEC: 10000 (10.000 V)
 
