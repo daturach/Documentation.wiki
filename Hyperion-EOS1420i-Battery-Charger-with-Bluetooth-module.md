@@ -56,7 +56,9 @@ Hyperion with Bluetooth module installed outside of the case:
 
 ![Hyperion with BT module](https://github.com/daturach/divers/blob/main/hyperion_bt_module.jpg)
 
-### Important note:
+### ~~Important note:~~
 
-### With my current setup, I can read data from the Hyperion without issues. However, I cannot save data back to the hyperion. 
-### More info later when available.
+### ~~With my current setup, I can read data from the Hyperion without issues. However, I cannot save data back to the hyperion.~~ 
+### ~~More info later when available.~~
+
+### Not true anymore:  I was probably just too far from my PC bluetooth module. Everything works as expected.
