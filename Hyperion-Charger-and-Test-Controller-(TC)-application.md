@@ -239,13 +239,16 @@ Checksum: last 4 bytes (4BA1)
 |000A81 0013 01FE| Read MEM 19 |
 |000A81 0014 01FF| Read MEM 20 |
 |000A0C 0001 0205| Read All MEM |
-|000E05 0002 0003 02BF| Charge, Solo Mode, Param in MEM 02 |
 |000A09 0000 01FA| Stop !|
-|000E06 0002 0003 02C0| Discharge (06), Solo Mode, Param in MEM 02|
-|000E07 0002 0003 02C1| Storage (07), Solo Mode, Param in MEM 02|
-|000E11 0007 0003 02C1| Balance (11), Solo Mode, Param in MEM 07|
-|000E07 0007 0003 02C6| Storage (07), Solo Mode, Param in MEM 07|
-|000E06 0007 0003 02C5| Discharge (06), Solo Mode, Param in MEM 07|
+|000E05 0002 0003 02BF| Charge (05), Param in MEM 02, Solo Mode |
+|000E05 000E 0000 02CF| Charge (05), Param in MEM 14, Automatic (NiMh+NiCd) |
+|000E05 000E 0001 02D0| Charge (05), Param in MEM 14, Normal (NiMh+NiCd) |
+|000E05 000E 0002 02D1| Charge (05), Param in MEM 14, Linear (NiMh+NiCd) |
+|000E06 0002 0003 02C0| Discharge (06), Param in MEM 02, Solo Mode |
+|000E06 0007 0003 02C5| Discharge (06), Param in MEM 07, Solo Mode |
+|000E11 0007 0003 02C1| Balance (11), Param in MEM 07, Solo Mode |
+|000E07 0002 0003 02C1| Storage (07), Param in MEM 02, Solo Mode |
+|000E07 0007 0003 02C6| Storage (07), Param in MEM 07, Solo Mode |
 |000A83 0000 01FC| Read User setup data
 |003603 0000 0001 0001 0006 0001 0001 0001 0002 0118 0190 0009 2710 0A60| Set User setup data|
 
