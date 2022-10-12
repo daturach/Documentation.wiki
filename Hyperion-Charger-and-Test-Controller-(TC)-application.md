@@ -48,9 +48,9 @@ Example: 7h4 means position 7, 4 bytes, meaning 0001 in the above value. Note th
 
 63h4: TVC adjust voltage in mV (0000)
 
-67h4: Pb Bat floating voltage in V (0000)
+67h4: Pb Bat floating voltage in mV (0000)
 
-71h4: Pb Bat charger voltage in V (0000)
+71h4: Pb Bat charger voltage in mV (0000)
 
 75h4: TCS Set store in % (0000)
 
