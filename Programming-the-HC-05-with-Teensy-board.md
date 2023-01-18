@@ -36,3 +36,5 @@ To change values:
 Schematic:
 
 ![Schematic](https://github.com/daturach/Teensy/blob/main/schematic_hc_05_teensy.png)
+
+**Note:** In another project, I wanted to use these modules in Master mode. Bad luck: they didnt work. The module does accept the AT command. However, it does not switch to master. The items are advertised as being Master/Slave. I guess they loaded the wrong software or it's the wrong PCB or both! Anyway, you are never sure what you are going to get...
