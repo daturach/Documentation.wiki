@@ -13,6 +13,12 @@ The 4 butterfly nuts on the corners have been replaced by pawls and rachets on o
 
 ![](https://github.com/daturach/weaving/blob/main/loom_4.jpg)
 
+
+First project...
+
+![](https://github.com/daturach/weaving/blob/main/loom_5.jpg)
+
+
 Happy weaving
 
 ##### Credits: Pawl: from Prusa printables web site; ratchet: modeled with FreeCAD ratchet workbench
