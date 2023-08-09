@@ -1,4 +1,4 @@
-### From rustic vintage to modern and usable: the transformation of a loom...
+### Loom upgrade: from rustic vintage to modern and usable
 
 An upgraded loom to make it more rigid and easy to use. Parts in orange have been 3D printed.
 I have added 2 wood battens to improve the rigidity, 2 other wood battens to make it higher and more comfortable, and 2 dowel rods 
