@@ -52,5 +52,8 @@ Ressolder everything back and put a new heat shrink tube. Connect the BMS, test 
 
 ![Pack wrapped](https://github.com/daturach/Ebike/blob/main/ezee_pack_wrapped.jpg)
 
+### Connections
+
+![Connections](https://github.com/daturach/Ebike/blob/main/ezee_13s4p_connections.jpg)
 
 Happy biking
