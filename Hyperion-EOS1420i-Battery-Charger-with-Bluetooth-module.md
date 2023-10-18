@@ -56,9 +56,11 @@ Hyperion with Bluetooth module installed outside of the case:
 
 ![Hyperion with BT module](https://github.com/daturach/divers/blob/main/hyperion_bt_module.jpg)
 
-### ~~Important note:~~
+### Update for Windows 11:
 
-### ~~With my current setup, I can read data from the Hyperion without issues. However, I cannot save data back to the hyperion.~~ 
-### ~~More info later when available.~~
+The " Hyperion EOS Control & Data Suite" application still works in Win 11. However you have to install the .NET Framework 3.5.
 
-### Not true anymore:  I was probably just too far from my PC bluetooth module. Everything works as expected.
+From the Taskbar search input, type "Windows features" and enable .NET Framework 3.5. Then install the Data Suite.
+
+![Windows features dialog box](https://github.com/daturach/divers/blob/main/hyperion_BT_framework.jpg)
+
