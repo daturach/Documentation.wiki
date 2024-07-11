@@ -29,3 +29,6 @@ A few pictures showing the original battery...
 and how it is going to be, obviously with new cells!
 
 ![](https://github.com/daturach/Ebike/blob/main/bionx_case_open_new_org.jpg)
+
+
+We can now move on to  [building the battery](https://github.com/daturach/Documentation/wiki/Ebike:-Repurposing-a-Bionx-battery-case-%E2%80%90-construction)
