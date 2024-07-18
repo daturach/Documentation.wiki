@@ -64,3 +64,26 @@ From the Taskbar search input, type "Windows features" and enable .NET Framework
 
 ![Windows features dialog box](https://github.com/daturach/divers/blob/main/hyperion_BT_framework.jpg)
 
+### Update for Linux:
+
+I have that module running under MxLinux 23.3_x64 with KDE. However, the "Hyperion EOS Control & Data Suite" does not run
+under Linux. You can use an application like [Test Controller](https://github.com/daturach/Documentation/wiki/Hyperion-Charger-and-Test-Controller-(TC)-application) to record your data.
+
+This distribution does have the needed tools to connect the HC-05 to the Test Controller.
+Connect your BT dongle and enable BT on your PC. Switch on your charger.
+In a Linux console, type:
+
+`sudo hcitool scan`
+
+You will see the address of your HC-05 module. Suppose it's `01:02:03:04:05:06`.
+Then:
+
+`sudo rfcomm bind 0 01:02:03:04:05:06`
+
+`sudo rfcomm connect 1 01:02:03:04:05:06`
+
+If you get in return:
+
+`Connected /dev/rfcomm1 to 01:02:03:04:05:06 on channel 1. Press CTRL-C for hang-up`
+
+you are connected to your PC. 
