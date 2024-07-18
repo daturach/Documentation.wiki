@@ -14,6 +14,9 @@ Pictures of that work...
 
 ![](https://github.com/daturach/Ebike/blob/main/bionx_battery_pack_groups_done_2.jpg)
 
+
+Some testing with a battery charger before wrapping everything up. 
+
 ![](https://github.com/daturach/Ebike/blob/main/bionx_battery_pack_testing.jpg)
 
 ![](https://github.com/daturach/Ebike/blob/main/bionx_battery_pack_with_kapton.jpg)
