@@ -11,9 +11,7 @@ In this project, I'll walk you through the process of creating a tachometer usin
 
 
 ### Sketch
-[Sketch](https://github.com/daturach/ESP8266/blob/master/tachometer/wemos_tachometer.ino)
-
-The sketch is commented and is pretty easy to understand. 
+The [Sketch](https://github.com/daturach/ESP8266/blob/master/tachometer/wemos_tachometer.ino) is compiled with Arduino IDE 2.3.2. It is commented and is easy to understand. 
 
 The [OLED display libraries](https://github.com/daturach/ESP8266/tree/master/portable_thermometer/libraries) are pretty old and you must use them. The new ones won't work with this sketch.
 
