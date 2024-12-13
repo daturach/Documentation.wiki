@@ -7,7 +7,7 @@ In this project, I developed a system to measure and display the speed of a Brus
 * Arduino Nano
 * ESC (Electronic Speed Controller) from Ali
 * Hard Disk Drive (HDD)
-* Tachometer ([see here](https://github.com/daturach/ESP8266/tree/master/tachometer))
+* Tachometer ([see here](https://github.com/daturach/Documentation/wiki/Creating-a-Tachometer-with-a-WeMos-Board,-OLED-Shield,-and-IR-Sensor))
 * LiPo Battery (2S-4S)
 
 ### Schematics
