@@ -31,3 +31,14 @@ Test the PWM output of your Arduino. You should get a signal with a frequency of
 **Prepare the Disc:** On the other side of the HDD ([See here](https://github.com/daturach/Arduino/blob/master/hard_drive_ctrl/hdd2.jpg)), glue a black stripe. Make sure you did a backup of your data :-). This stripe will work with the tachometer ([See here](https://github.com/daturach/ESP8266/tree/master/tachometer)).
 
 **Mount the Sensor:** Stick the sensor through the lid by making a hole. The sensor should be close to the disk surface, about 3-4 mm. Don’t close the lid just yet ([here](https://github.com/daturach/Arduino/blob/master/hard_drive_ctrl/hdd4.jpg) and [here](https://github.com/daturach/Arduino/blob/master/hard_drive_ctrl/hdd3.jpg)).
+
+### Connecting Everything Together
+
+1. **Initial Setup:** Ensure your potentiometer is set to the lowest speed to prevent the security feature from shutting down the ESC if you try to start at full speed.
+
+1. **Start Slowly:** Gradually increase the speed. If you start hearing noise, manually spin the disk. The motor may need a nudge to start because it lacks hall sensors or other means to determine the direction. You may need to try a few times before it begins to spin.
+
+1. **Final Setup:** Attach the tachometer and close the lid. If everything is working correctly, you should see the number of revolutions displayed on the screen.
+
+
+To be continued...
