@@ -41,4 +41,26 @@ Test the PWM output of your Arduino. You should get a signal with a frequency of
 1. **Final Setup:** Attach the tachometer and close the lid. If everything is working correctly, you should see the number of revolutions displayed on the screen.
 
 
-To be continued...
+### Calculating the number of poles pairs p 
+
+If you know the frequency of the back EMF, and the speed of your motor S
+you can calculate p:
+
+p = f_backEMF/S
+
+The tachymeter measured 75 revolutions per seconds.
+
+p = 450.4/75 = 6
+
+The oscilloscope is connected between a phase and the star connection common of the BLDC motor (not the ground of your circuit). Make sure again
+you know how to deal with an earthed oscilloscope because bad things may happen!
+
+![](https://github.com/daturach/Arduino/blob/master/hard_drive_ctrl/backemf2.png)
+
+The number of poles N is therefore 2p = 12
+
+You can now calculate the speed of this motor knowing N.
+
+![](https://github.com/daturach/Arduino/blob/master/hard_drive_ctrl/backemf1.png)
+
+Happy calculating !
