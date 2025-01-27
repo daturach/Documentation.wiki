@@ -4,24 +4,20 @@ You need a 3d printer, a tripod compatible with mine, a dowel rod, screws and nu
 
 See list at the bottom of this page.
 
-All modified/new step files are located in a [unique archived file](https://github.com/daturach/divers/blob/main/tripod_step.zip)
+All modified/new step files are located in a [unique archived zip file](https://github.com/daturach/divers/blob/main/tripod_step.zip).
 
 The unmodified step/stl files can be found at the following locations:
 
 * [Universal Phone Tripod Mount: (no changes)](https://www.thingiverse.com/thing:2423960)
 * [Open Source Universal Ball Joint (to reuse!)  ](https://www.thingiverse.com/thing:4739696)
+* [Cullmann Video 3200 Tripod Plate (compatible with mine)](https://www.printables.com/model/62942-cullmann-video-3200-tripod-plate)
 
-I modified these parts:
+I modified these parts: (in the archived zip)
 
 * [tripod_screw_with_plate.step](https://github.com/daturach/divers/blob/main/tripod_step.zip)
 * [tripod_ball_with_screw.step](https://github.com/daturach/divers/blob/main/tripod_step.zip)
-* [Cullmann Video 3200 Tripod Plate (compatible with mine)](https://www.printables.com/model/62942-cullmann-video-3200-tripod-plate)
-
-Modified: [tripod_plate.step](https://github.com/daturach/divers/blob/main/tripod_step.zip) 
-
-Others:
-
-[Clamp (2x): tripod_plate_clamp.step](https://github.com/daturach/divers/blob/main/tripod_step.zip)
+* [tripod_plate.step](https://github.com/daturach/divers/blob/main/tripod_step.zip) 
+* [Clamp (2x): tripod_plate_clamp.step](https://github.com/daturach/divers/blob/main/tripod_step.zip)
 
 A few picts to help putting all together:
 
