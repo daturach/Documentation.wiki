@@ -8,17 +8,14 @@ All modified/new step files are located in a [unique archived file](https://gith
 
 The unmodified step/stl files can be found at the following locations:
 
-[Universal Phone Tripod Mount: (no changes)](https://www.thingiverse.com/thing:2423960)
-
-[Open Source Universal Ball Joint (to reuse!)  ](https://www.thingiverse.com/thing:4739696)
+* [Universal Phone Tripod Mount: (no changes)](https://www.thingiverse.com/thing:2423960)
+* [Open Source Universal Ball Joint (to reuse!)  ](https://www.thingiverse.com/thing:4739696)
 
 I modified these parts:
 
-[tripod_screw_with_plate.step](https://github.com/daturach/divers/blob/main/tripod_step.zip)
-
-[tripod_ball_with_screw.step](https://github.com/daturach/divers/blob/main/tripod_step.zip)
-
-[Cullmann Video 3200 Tripod Plate (compatible with mine)](https://www.printables.com/model/62942-cullmann-video-3200-tripod-plate)
+* [tripod_screw_with_plate.step](https://github.com/daturach/divers/blob/main/tripod_step.zip)
+* [tripod_ball_with_screw.step](https://github.com/daturach/divers/blob/main/tripod_step.zip)
+* [Cullmann Video 3200 Tripod Plate (compatible with mine)](https://www.printables.com/model/62942-cullmann-video-3200-tripod-plate)
 
 Modified: [tripod_plate.step](https://github.com/daturach/divers/blob/main/tripod_step.zip) 
 
@@ -35,11 +32,9 @@ A few picts to help putting all together:
 
 Other hardware:
 
-Cullmann tripod
-
-Dowel rod: 1 meter x 20mm (Don't go below 20mm.)
-
-Screws, nuts
+* Cullmann tripod
+* Dowel rod: 1 meter x 20mm (Don't go below 20mm.)
+* Screws, nuts
 
 Note: all parts printed in PLA.
 
