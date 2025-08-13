@@ -22,6 +22,10 @@ They must be printed on a A4 page.
 
 ![alt](https://github.com/daturach/divers/blob/main/power_supply_board_traces_flip.jpg)
 
+* These are the connections I drew to get the schematics from.
+
+![alt](https://github.com/daturach/divers/blob/main/power_supply_transparent.jpg)
+
 * Reverse engineer the board and make a schematics. That's the tedious part!
 
 ![alt](https://github.com/daturach/divers/blob/main/power_supply_board_schematics.jpg)
