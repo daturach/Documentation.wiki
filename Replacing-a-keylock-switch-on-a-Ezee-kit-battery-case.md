@@ -18,7 +18,7 @@ when looking at the pin position (retracted or not retracted). See below
 ![alt](https://github.com/daturach/divers/blob/main/ezee_kit_bat_keylock_on.jpg)
 
 
-In term of electrical parameters, I need a switch that supports around 10 A for a short period. (P = 48V x 10 A = 480W)
+In term of electrical parameters, I need a switch that supports around 10 A for a short period. (Pmotor = 48V x 10 A = 480W)
 
 I removed the broken switch. I was using the bike with a jumper cable and anti-sparks connectors. It worked pretty well.
 
