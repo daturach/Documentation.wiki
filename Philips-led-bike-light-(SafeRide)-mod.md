@@ -18,4 +18,4 @@ on the correct side of the connector.
 
 Take your favorite power bank and test it.
 
-Happy biking!
+Happy biking...with lights!
